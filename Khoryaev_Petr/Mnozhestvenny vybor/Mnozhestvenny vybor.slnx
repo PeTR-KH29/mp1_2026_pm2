@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Mnozhestvenny vybor/Mnozhestvenny vybor.vcxproj" Id="3c7ed78c-3902-4484-8e89-d4d1e01affcf" />
+</Solution>
